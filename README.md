@@ -31,7 +31,7 @@ assets/
 - **About** — bio + tech pills
 - **Skills** — an interactive console: four disciplines (Networking & IT, IT Support & Hardware,
   AI & Automation, Development) as tabs, each with its own animated illustration
-- **Work** — bento grid of seven real projects; click a card's picture to open the **lightbox**
+- **Work** — bento grid of twelve finished projects plus two research write-ups; click a card's picture to open the **lightbox**
 - **Contact** — email, GitHub, LinkedIn, WhatsApp
 
 ## Intro
