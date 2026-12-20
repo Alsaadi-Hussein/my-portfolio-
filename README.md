@@ -76,3 +76,7 @@ The keys match the `PROJECT / 0N` label on each card, and the pictures are paged
 - **Email:** alsaadihusseinsaad@gmail.com
 - **GitHub:** https://github.com/Alsaadi-Hussein
 - **LinkedIn:** https://www.linkedin.com/in/hussein-alsaadi
+
+## License
+
+Released under the [MIT License](LICENSE). © 2026 Hussein Al-Saadi.
